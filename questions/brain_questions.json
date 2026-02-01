@@ -1,0 +1,745 @@
+[
+  {
+    "question": "What tool is used to browse the internet?",
+    "options": ["Calculator", "Browser", "Editor", "Terminal"],
+    "answer": "Browser"
+  },
+  {
+    "question": "Which animal is known for its trunk?",
+    "options": ["Tiger", "Elephant", "Monkey", "Rhino"],
+    "answer": "Elephant"
+  },
+  {
+    "question": "What do you call a place where books are borrowed?",
+    "options": ["School", "Library", "Museum", "Office"],
+    "answer": "Library"
+  },
+  {
+    "question": "Which number comes after 99?",
+    "options": ["98", "100", "101", "90"],
+    "answer": "100"
+  },
+  {
+    "question": "What is used to clean your teeth?",
+    "options": ["Soap", "Towel", "Toothbrush", "Comb"],
+    "answer": "Toothbrush"
+  },
+  {
+    "question": "Which planet is known as the Blue Planet?",
+    "options": ["Mars", "Venus", "Earth", "Neptune"],
+    "answer": "Earth"
+  },
+  {
+    "question": "What do you call moving pictures with sound?",
+    "options": ["Photos", "Movies", "Books", "Songs"],
+    "answer": "Movies"
+  },
+  {
+    "question": "Which object is used to open bottles?",
+    "options": ["Spoon", "Opener", "Knife", "Key"],
+    "answer": "Opener"
+  },
+  {
+    "question": "What is the opposite of 'empty'?",
+    "options": ["Clean", "Big", "Full", "Light"],
+    "answer": "Full"
+  },
+  {
+    "question": "Which animal is famous for building dams?",
+    "options": ["Otter", "Beaver", "Duck", "Frog"],
+    "answer": "Beaver"
+  },
+  [
+  {
+    "question": "What device is used to type text?",
+    "options": ["Mouse", "Keyboard", "Monitor", "Printer"],
+    "answer": "Keyboard"
+  },
+  {
+    "question": "Which animal is known for its spots?",
+    "options": ["Lion", "Leopard", "Horse", "Wolf"],
+    "answer": "Leopard"
+  },
+  {
+    "question": "What do you call frozen clouds that fall from the sky?",
+    "options": ["Rain", "Snow", "Fog", "Mist"],
+    "answer": "Snow"
+  },
+  {
+    "question": "Which shape looks like a ball?",
+    "options": ["Cube", "Sphere", "Square", "Triangle"],
+    "answer": "Sphere"
+  },
+  {
+    "question": "What is used to send letters?",
+    "options": ["Email", "Post office", "Messenger", "Fax"],
+    "answer": "Post office"
+  },
+  {
+    "question": "Which fruit is green and sour?",
+    "options": ["Apple", "Lime", "Banana", "Mango"],
+    "answer": "Lime"
+  },
+  {
+    "question": "What is the opposite of 'loud'?",
+    "options": ["Soft", "Quiet", "Fast", "Sharp"],
+    "answer": "Quiet"
+  },
+  {
+    "question": "Which object shows your reflection?",
+    "options": ["Window", "Screen", "Mirror", "Glass"],
+    "answer": "Mirror"
+  },
+  {
+    "question": "What do you call the day after Friday?",
+    "options": ["Thursday", "Saturday", "Sunday", "Monday"],
+    "answer": "Saturday"
+  },
+  {
+    "question": "Which animal is known for its intelligence?",
+    "options": ["Dog", "Dolphin", "Cow", "Sheep"],
+    "answer": "Dolphin"
+  },
+  [
+  {
+    "question": "What device is used to listen to music?",
+    "options": ["Speaker", "Scanner", "Router", "Camera"],
+    "answer": "Speaker"
+  },
+  {
+    "question": "Which animal is known for its long tail?",
+    "options": ["Frog", "Monkey", "Sheep", "Pig"],
+    "answer": "Monkey"
+  },
+  {
+    "question": "What is used to cut food?",
+    "options": ["Spoon", "Fork", "Knife", "Plate"],
+    "answer": "Knife"
+  },
+  {
+    "question": "Which month has 28 days every year?",
+    "options": ["February", "All months", "January", "June"],
+    "answer": "All months"
+  },
+  {
+    "question": "What do you wear on your head?",
+    "options": ["Shoes", "Hat", "Gloves", "Socks"],
+    "answer": "Hat"
+  },
+  {
+    "question": "Which animal is known for its thick fur?",
+    "options": ["Bear", "Snake", "Lizard", "Frog"],
+    "answer": "Bear"
+  },
+  {
+    "question": "What is used to take notes?",
+    "options": ["Notebook", "Plate", "Spoon", "Brush"],
+    "answer": "Notebook"
+  },
+  {
+    "question": "Which color is made by mixing red and yellow?",
+    "options": ["Purple", "Green", "Orange", "Blue"],
+    "answer": "Orange"
+  },
+  {
+    "question": "What do you call a vehicle with two wheels?",
+    "options": ["Car", "Bicycle", "Bus", "Truck"],
+    "answer": "Bicycle"
+  },
+  {
+    "question": "Which object is used to lock a door?",
+    "options": ["Key", "Chain", "Lock", "Button"],
+    "answer": "Lock"
+  },
+  {
+    "question": "What is the opposite of 'early'?",
+    "options": ["Fast", "Late", "Soon", "Quick"],
+    "answer": "Late"
+  },
+  {
+    "question": "Which animal can swim?",
+    "options": ["Fish", "Cat", "Horse", "Cow"],
+    "answer": "Fish"
+  },
+  {
+    "question": "What is used to carry water?",
+    "options": ["Basket", "Bottle", "Book", "Pillow"],
+    "answer": "Bottle"
+  },
+  {
+    "question": "Which planet is famous for its red color?",
+    "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What is the opposite of 'strong'?",
+    "options": ["Heavy", "Weak", "Big", "Hard"],
+    "answer": "Weak"
+  },
+  {
+    "question": "Which object is used to see far away?",
+    "options": ["Microscope", "Telescope", "Camera", "Mirror"],
+    "answer": "Telescope"
+  },
+  {
+    "question": "What do you call a place to sleep?",
+    "options": ["Chair", "Bed", "Table", "Shelf"],
+    "answer": "Bed"
+  },
+  {
+    "question": "Which animal is known for its shell?",
+    "options": ["Crab", "Dog", "Bird", "Horse"],
+    "answer": "Crab"
+  },
+  {
+    "question": "What is used to send messages instantly online?",
+    "options": ["Letter", "Chat app", "Postcard", "Fax"],
+    "answer": "Chat app"
+  },
+  {
+    "question": "Which object is used to clean the floor?",
+    "options": ["Broom", "Pillow", "Plate", "Cup"],
+    "answer": "Broom"
+  },
+  [
+  {
+    "question": "What do you call a device that shows time?",
+    "options": ["Phone", "Clock", "Calendar", "Radio"],
+    "answer": "Clock"
+  },
+  {
+    "question": "Which animal is known for hopping?",
+    "options": ["Dog", "Kangaroo", "Cow", "Horse"],
+    "answer": "Kangaroo"
+  },
+  {
+    "question": "What is used to write on a whiteboard?",
+    "options": ["Pen", "Chalk", "Marker", "Pencil"],
+    "answer": "Marker"
+  },
+  {
+    "question": "Which fruit has seeds on the outside?",
+    "options": ["Apple", "Banana", "Strawberry", "Grape"],
+    "answer": "Strawberry"
+  },
+  {
+    "question": "What is the opposite of 'dark'?",
+    "options": ["Night", "Bright", "Dim", "Black"],
+    "answer": "Bright"
+  },
+  {
+    "question": "Which object is used to sit on?",
+    "options": ["Table", "Chair", "Bed", "Shelf"],
+    "answer": "Chair"
+  },
+  {
+    "question": "What do you call moving air?",
+    "options": ["Smoke", "Wind", "Fog", "Steam"],
+    "answer": "Wind"
+  },
+  {
+    "question": "Which animal has eight legs?",
+    "options": ["Ant", "Spider", "Dog", "Bee"],
+    "answer": "Spider"
+  },
+  {
+    "question": "What is used to open cans?",
+    "options": ["Knife", "Opener", "Spoon", "Fork"],
+    "answer": "Opener"
+  },
+  {
+    "question": "Which shape has four sides?",
+    "options": ["Circle", "Triangle", "Square", "Oval"],
+    "answer": "Square"
+  },
+  {
+    "question": "What is the opposite of 'clean'?",
+    "options": ["Dry", "Dirty", "Wet", "Old"],
+    "answer": "Dirty"
+  },
+  {
+    "question": "Which animal is known for flying at night?",
+    "options": ["Bird", "Bat", "Butterfly", "Bee"],
+    "answer": "Bat"
+  },
+  {
+    "question": "What do you call a group of stars?",
+    "options": ["Galaxy", "Cloud", "Planet", "Comet"],
+    "answer": "Galaxy"
+  },
+  {
+    "question": "Which object is used to erase pencil marks?",
+    "options": ["Pen", "Sharpener", "Eraser", "Marker"],
+    "answer": "Eraser"
+  },
+  {
+    "question": "What is the opposite of 'heavy'?",
+    "options": ["Large", "Light", "Strong", "Hard"],
+    "answer": "Light"
+  },
+  {
+    "question": "Which animal is known for its web?",
+    "options": ["Ant", "Spider", "Worm", "Fly"],
+    "answer": "Spider"
+  },
+  {
+    "question": "What do you use to see your face?",
+    "options": ["Window", "Mirror", "Phone", "Water"],
+    "answer": "Mirror"
+  },
+  {
+    "question": "Which fruit is orange in color?",
+    "options": ["Apple", "Orange", "Pear", "Kiwi"],
+    "answer": "Orange"
+  },
+  {
+    "question": "What is used to measure distance?",
+    "options": ["Clock", "Ruler", "Scale", "Thermometer"],
+    "answer": "Ruler"
+  },
+  {
+    "question": "Which animal lives in a hive?",
+    "options": ["Ant", "Bee", "Wasp", "Fly"],
+    "answer": "Bee"
+  },
+  {
+    "question": "What is the opposite of 'start'?",
+    "options": ["Begin", "Stop", "Move", "Run"],
+    "answer": "Stop"
+  },
+  {
+    "question": "Which object is used to dry your body?",
+    "options": ["Soap", "Towel", "Brush", "Sponge"],
+    "answer": "Towel"
+  },
+  {
+    "question": "What do you call water falling from the sky?",
+    "options": ["Snow", "Rain", "Fog", "Mist"],
+    "answer": "Rain"
+  },
+  {
+    "question": "Which animal is known for its mane?",
+    "options": ["Tiger", "Lion", "Horse", "Bear"],
+    "answer": "Lion"
+  },
+  {
+    "question": "What is used to store files digitally?",
+    "options": ["Folder", "Notebook", "Box", "Bag"],
+    "answer": "Folder"
+  },
+  [
+  {
+    "question": "What do you call frozen water?",
+    "options": ["Ice", "Snow", "Steam", "Rain"],
+    "answer": "Ice"
+  },
+  {
+    "question": "Which animal is known for saying 'meow'?",
+    "options": ["Dog", "Cat", "Cow", "Bird"],
+    "answer": "Cat"
+  },
+  {
+    "question": "What is used to unlock a phone?",
+    "options": ["Key", "Password", "Hammer", "Cable"],
+    "answer": "Password"
+  },
+  {
+    "question": "Which planet is closest to the Sun?",
+    "options": ["Venus", "Earth", "Mercury", "Mars"],
+    "answer": "Mercury"
+  },
+  {
+    "question": "What do you drink in the morning to wake up?",
+    "options": ["Juice", "Coffee", "Milk", "Water"],
+    "answer": "Coffee"
+  },
+  {
+    "question": "Which animal is famous for its stripes?",
+    "options": ["Lion", "Tiger", "Leopard", "Cheetah"],
+    "answer": "Tiger"
+  },
+  {
+    "question": "What is used to type on a computer?",
+    "options": ["Mouse", "Keyboard", "Screen", "Speaker"],
+    "answer": "Keyboard"
+  },
+  {
+    "question": "Which shape has no corners?",
+    "options": ["Square", "Triangle", "Circle", "Rectangle"],
+    "answer": "Circle"
+  },
+  {
+    "question": "What do you call a baby cat?",
+    "options": ["Puppy", "Cub", "Kitten", "Calf"],
+    "answer": "Kitten"
+  },
+  {
+    "question": "Which object shows your reflection?",
+    "options": ["Glass", "Mirror", "Water", "Screen"],
+    "answer": "Mirror"
+  },
+  {
+    "question": "What is the opposite of 'hot'?",
+    "options": ["Warm", "Cold", "Cool", "Dry"],
+    "answer": "Cold"
+  },
+  {
+    "question": "Which animal can change its color?",
+    "options": ["Snake", "Chameleon", "Frog", "Lizard"],
+    "answer": "Chameleon"
+  },
+  {
+    "question": "What do you call the day after Sunday?",
+    "options": ["Friday", "Saturday", "Monday", "Tuesday"],
+    "answer": "Monday"
+  },
+  {
+    "question": "Which tool is used to hammer nails?",
+    "options": ["Screwdriver", "Hammer", "Wrench", "Drill"],
+    "answer": "Hammer"
+  },
+  {
+    "question": "What do bees make?",
+    "options": ["Milk", "Honey", "Wax", "Juice"],
+    "answer": "Honey"
+  },
+  {
+    "question": "Which animal is known for its trunk?",
+    "options": ["Rhino", "Elephant", "Hippo", "Tapir"],
+    "answer": "Elephant"
+  },
+  {
+    "question": "What do you call a place to buy medicine?",
+    "options": ["Market", "Hospital", "Pharmacy", "Clinic"],
+    "answer": "Pharmacy"
+  },
+  {
+    "question": "Which object is used to tell direction?",
+    "options": ["Map", "Compass", "Clock", "Radar"],
+    "answer": "Compass"
+  },
+  {
+    "question": "What is the opposite of 'open'?",
+    "options": ["Close", "Closed", "Shut", "Lock"],
+    "answer": "Closed"
+  },
+  {
+    "question": "Which animal lives in the ocean?",
+    "options": ["Dog", "Whale", "Horse", "Cat"],
+    "answer": "Whale"
+  },
+  {
+    "question": "What do you call written music?",
+    "options": ["Lyrics", "Notes", "Sheet music", "Sound"],
+    "answer": "Sheet music"
+  },
+  {
+    "question": "Which object is used to charge a phone?",
+    "options": ["Battery", "Cable", "Plug", "Adapter"],
+    "answer": "Cable"
+  },
+  {
+    "question": "What do you call the largest planet?",
+    "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Which animal is known for being slow?",
+    "options": ["Rabbit", "Dog", "Sloth", "Horse"],
+    "answer": "Sloth"
+  },
+  {
+    "question": "What do you call frozen rain?",
+    "options": ["Snow", "Ice", "Hail", "Sleet"],
+    "answer": "Hail"
+  },
+  [
+  {
+    "question": "What do you call the star at the center of our solar system?",
+    "options": ["Moon", "Sun", "Mars", "Earth"],
+    "answer": "Sun"
+  },
+  {
+    "question": "Which animal is known for barking?",
+    "options": ["Cat", "Dog", "Cow", "Sheep"],
+    "answer": "Dog"
+  },
+  {
+    "question": "What is used to unlock a door?",
+    "options": ["Button", "Key", "Handle", "Chain"],
+    "answer": "Key"
+  },
+  {
+    "question": "Which season comes after summer?",
+    "options": ["Winter", "Spring", "Autumn", "Monsoon"],
+    "answer": "Autumn"
+  },
+  {
+    "question": "What do you call a place to learn?",
+    "options": ["Market", "School", "Hospital", "Office"],
+    "answer": "School"
+  },
+  {
+    "question": "Which animal is known for its spots?",
+    "options": ["Tiger", "Leopard", "Wolf", "Bear"],
+    "answer": "Leopard"
+  },
+  {
+    "question": "What is used to cut paper?",
+    "options": ["Knife", "Scissors", "Ruler", "Tape"],
+    "answer": "Scissors"
+  },
+  {
+    "question": "Which color is the sky on a clear day?",
+    "options": ["Green", "Blue", "Red", "Yellow"],
+    "answer": "Blue"
+  },
+  {
+    "question": "What do you call a baby dog?",
+    "options": ["Cub", "Kitten", "Puppy", "Calf"],
+    "answer": "Puppy"
+  },
+  {
+    "question": "Which object is used to tell time?",
+    "options": ["Phone", "Clock", "Map", "Scale"],
+    "answer": "Clock"
+  },
+  {
+    "question": "What is the opposite of 'big'?",
+    "options": ["Tall", "Small", "Wide", "Long"],
+    "answer": "Small"
+  },
+  {
+    "question": "Which animal can fly?",
+    "options": ["Dog", "Bird", "Cat", "Cow"],
+    "answer": "Bird"
+  },
+  {
+    "question": "What is used to clean hands?",
+    "options": ["Soap", "Oil", "Paint", "Glue"],
+    "answer": "Soap"
+  },
+  {
+    "question": "Which planet is known for rings?",
+    "options": ["Mars", "Earth", "Saturn", "Venus"],
+    "answer": "Saturn"
+  },
+  {
+    "question": "What do you call the opposite of 'yes'?",
+    "options": ["Okay", "No", "Maybe", "Sure"],
+    "answer": "No"
+  },
+  {
+    "question": "Which object is used to carry books?",
+    "options": ["Box", "Backpack", "Basket", "Bag"],
+    "answer": "Backpack"
+  },
+  {
+    "question": "What do you call a large body of salt water?",
+    "options": ["Lake", "River", "Ocean", "Pond"],
+    "answer": "Ocean"
+  },
+  {
+    "question": "Which animal is known for its horns?",
+    "options": ["Horse", "Goat", "Dog", "Cat"],
+    "answer": "Goat"
+  },
+  {
+    "question": "What is used to light a dark room?",
+    "options": ["Fan", "Lamp", "Mirror", "Clock"],
+    "answer": "Lamp"
+  },
+  {
+    "question": "Which fruit is yellow when ripe?",
+    "options": ["Apple", "Banana", "Grape", "Cherry"],
+    "answer": "Banana"
+  },
+  {
+    "question": "What do you call the opposite of 'fast'?",
+    "options": ["Quick", "Slow", "Rapid", "Swift"],
+    "answer": "Slow"
+  },
+  {
+    "question": "Which animal is known for carrying its home?",
+    "options": ["Crab", "Snail", "Turtle", "Frog"],
+    "answer": "Snail"
+  },
+  {
+    "question": "What is used to send emails?",
+    "options": ["Printer", "Computer", "Scanner", "Camera"],
+    "answer": "Computer"
+  },
+  {
+    "question": "Which shape looks like a ball?",
+    "options": ["Cube", "Sphere", "Square", "Triangle"],
+    "answer": "Sphere"
+  },
+  {
+    "question": "What do you call frozen dessert?",
+    "options": ["Cake", "Ice cream", "Candy", "Bread"],
+    "answer": "Ice cream"
+  },
+  [
+  {
+    "question": "What do you call liquid that falls from clouds?",
+    "options": ["Snow", "Rain", "Fog", "Mist"],
+    "answer": "Rain"
+  },
+  {
+    "question": "Which animal is known for its long neck?",
+    "options": ["Horse", "Giraffe", "Camel", "Deer"],
+    "answer": "Giraffe"
+  },
+  {
+    "question": "What is used to brush teeth?",
+    "options": ["Comb", "Toothbrush", "Sponge", "Towel"],
+    "answer": "Toothbrush"
+  },
+  {
+    "question": "Which color is made by mixing blue and yellow?",
+    "options": ["Purple", "Green", "Orange", "Brown"],
+    "answer": "Green"
+  },
+  {
+    "question": "What do you call a place to watch movies?",
+    "options": ["Library", "Cinema", "School", "Museum"],
+    "answer": "Cinema"
+  },
+  {
+    "question": "Which animal is known for producing milk?",
+    "options": ["Goat", "Cow", "Horse", "Sheep"],
+    "answer": "Cow"
+  },
+  {
+    "question": "What is used to unlock a bike?",
+    "options": ["Key", "Chain", "Lock", "Code"],
+    "answer": "Key"
+  },
+  {
+    "question": "Which day comes after Friday?",
+    "options": ["Sunday", "Monday", "Saturday", "Thursday"],
+    "answer": "Saturday"
+  },
+  {
+    "question": "What do you call the opposite of 'up'?",
+    "options": ["High", "Low", "Down", "Bottom"],
+    "answer": "Down"
+  },
+  {
+    "question": "Which object is used to drink water?",
+    "options": ["Plate", "Cup", "Bowl", "Jar"],
+    "answer": "Cup"
+  },
+  {
+    "question": "What do you call a baby sheep?",
+    "options": ["Calf", "Lamb", "Kid", "Cub"],
+    "answer": "Lamb"
+  },
+  {
+    "question": "Which animal is known for its shell?",
+    "options": ["Snail", "Dog", "Bird", "Horse"],
+    "answer": "Snail"
+  },
+  {
+    "question": "What is used to write with ink?",
+    "options": ["Pencil", "Pen", "Chalk", "Crayon"],
+    "answer": "Pen"
+  },
+  {
+    "question": "Which planet do humans live on?",
+    "options": ["Mars", "Venus", "Earth", "Jupiter"],
+    "answer": "Earth"
+  },
+  {
+    "question": "What is the opposite of 'old'?",
+    "options": ["Ancient", "Young", "Aged", "Used"],
+    "answer": "Young"
+  },
+  {
+    "question": "Which animal is known for its tusks?",
+    "options": ["Elephant", "Boar", "Walrus", "Hippo"],
+    "answer": "Elephant"
+  },
+  {
+    "question": "What do you call frozen milk dessert?",
+    "options": ["Ice cream", "Yogurt", "Butter", "Cheese"],
+    "answer": "Ice cream"
+  },
+  {
+    "question": "Which object is used to measure weight?",
+    "options": ["Ruler", "Scale", "Clock", "Tape"],
+    "answer": "Scale"
+  },
+  {
+    "question": "What do you call a written story?",
+    "options": ["Song", "Book", "Note", "Poem"],
+    "answer": "Book"
+  },
+  {
+    "question": "Which animal is known for its speed?",
+    "options": ["Elephant", "Cheetah", "Cow", "Bear"],
+    "answer": "Cheetah"
+  },
+  {
+    "question": "What is used to protect your eyes from sun?",
+    "options": ["Hat", "Sunglasses", "Cap", "Helmet"],
+    "answer": "Sunglasses"
+  },
+  {
+    "question": "Which object rings to signal danger?",
+    "options": ["Bell", "Whistle", "Alarm", "Horn"],
+    "answer": "Alarm"
+  },
+  {
+    "question": "What do you call the opposite of 'full'?",
+    "options": ["Loaded", "Empty", "Packed", "Heavy"],
+    "answer": "Empty"
+  },
+  {
+    "question": "Which animal lays eggs?",
+    "options": ["Dog", "Cat", "Bird", "Cow"],
+    "answer": "Bird"
+  },
+  {
+    "question": "What is used to carry money?",
+    "options": ["Wallet", "Box", "Pocket", "Bag"],
+    "answer": "Wallet"
+  },
+  {
+    "question": "Which shape has three sides?",
+    "options": ["Square", "Triangle", "Circle", "Oval"],
+    "answer": "Triangle"
+  },
+  {
+    "question": "What do you call a large vehicle for many people?",
+    "options": ["Car", "Bus", "Bike", "Taxi"],
+    "answer": "Bus"
+  },
+  {
+    "question": "Which animal is known for its quills?",
+    "options": ["Hedgehog", "Porcupine", "Beaver", "Otter"],
+    "answer": "Porcupine"
+  },
+  {
+    "question": "What is used to cook food on a stove?",
+    "options": ["Pan", "Plate", "Bowl", "Cup"],
+    "answer": "Pan"
+  },
+  {
+    "question": "What do you call the opposite of 'happy'?",
+    "options": ["Glad", "Sad", "Joyful", "Proud"],
+    "answer": "Sad"
+  }
+]
+
+]
+
+]
+
+]
+
+]
+
+]
+
+]
